@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.10bbfa1e.css","mappings":"AAAA,mCACE,YACF","sources":["index.css"],"sourcesContent":[".scrollbar-hide::-webkit-scrollbar {\n  display: none;\n}\n"],"names":[],"ignoreList":[],"sourceRoot":""}
