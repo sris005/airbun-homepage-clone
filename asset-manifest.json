@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.10bbfa1e.css",
-    "main.js": "/static/js/main.555e0149.js",
-    "static/js/453.95e42ac8.chunk.js": "/static/js/453.95e42ac8.chunk.js",
-    "index.html": "/index.html",
-    "main.10bbfa1e.css.map": "/static/css/main.10bbfa1e.css.map",
-    "main.555e0149.js.map": "/static/js/main.555e0149.js.map",
-    "453.95e42ac8.chunk.js.map": "/static/js/453.95e42ac8.chunk.js.map"
+    "main.css": "/airbun-homepage-clone/static/css/main.10bbfa1e.css",
+    "main.js": "/airbun-homepage-clone/static/js/main.02a8590d.js",
+    "static/js/453.95e42ac8.chunk.js": "/airbun-homepage-clone/static/js/453.95e42ac8.chunk.js",
+    "index.html": "/airbun-homepage-clone/index.html",
+    "main.10bbfa1e.css.map": "/airbun-homepage-clone/static/css/main.10bbfa1e.css.map",
+    "main.02a8590d.js.map": "/airbun-homepage-clone/static/js/main.02a8590d.js.map",
+    "453.95e42ac8.chunk.js.map": "/airbun-homepage-clone/static/js/453.95e42ac8.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.10bbfa1e.css",
-    "static/js/main.555e0149.js"
+    "static/js/main.02a8590d.js"
   ]
 }
